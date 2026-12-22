@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "countryCode": "US",
   "catalogVersion": "1.0.0",
-  "generatedAt": "2026-12-22T02:58:12.357Z",
+  "generatedAt": "2026-12-22T14:58:10.364Z",
   "issuers": [
     {
       "id": "issuer_us_amex",
@@ -10,6 +10,14 @@
       "slug": "amex",
       "displayName": "American Express",
       "websiteUrl": "https://www.americanexpress.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_bmo_us",
+      "countryCode": "US",
+      "slug": "bmo-us",
+      "displayName": "BMO US",
+      "websiteUrl": "https://www.bmo.com/",
       "active": true
     },
     {
@@ -24,8 +32,16 @@
       "id": "issuer_us_barclays",
       "countryCode": "US",
       "slug": "barclays",
-      "displayName": "Barclays",
+      "displayName": "Barclays US",
       "websiteUrl": "https://www.barclaysus.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_bread_financial",
+      "countryCode": "US",
+      "slug": "bread-financial",
+      "displayName": "Bread Financial",
+      "websiteUrl": "https://www.breadfinancial.com/",
       "active": true
     },
     {
@@ -53,6 +69,22 @@
       "active": true
     },
     {
+      "id": "issuer_us_citizens",
+      "countryCode": "US",
+      "slug": "citizens",
+      "displayName": "Citizens Bank",
+      "websiteUrl": "https://www.citizensbank.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_comenity",
+      "countryCode": "US",
+      "slug": "comenity",
+      "displayName": "Comenity",
+      "websiteUrl": "https://comenity.com/",
+      "active": true
+    },
+    {
       "id": "issuer_us_discover",
       "countryCode": "US",
       "slug": "discover",
@@ -61,10 +93,34 @@
       "active": true
     },
     {
+      "id": "issuer_us_fnbo",
+      "countryCode": "US",
+      "slug": "fnbo",
+      "displayName": "FNBO",
+      "websiteUrl": "https://www.fnbo.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_fifth_third",
+      "countryCode": "US",
+      "slug": "fifth-third",
+      "displayName": "Fifth Third Bank",
+      "websiteUrl": "https://www.53.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_huntington",
+      "countryCode": "US",
+      "slug": "huntington",
+      "displayName": "Huntington Bank",
+      "websiteUrl": "https://www.huntington.com/",
+      "active": true
+    },
+    {
       "id": "issuer_us_navy_federal",
       "countryCode": "US",
       "slug": "navy-federal",
-      "displayName": "Navy Federal Credit Union",
+      "displayName": "Navy Federal",
       "websiteUrl": "https://www.navyfederal.org/",
       "active": true
     },
@@ -89,7 +145,15 @@
       "countryCode": "US",
       "slug": "td-bank-us",
       "displayName": "TD Bank US",
-      "websiteUrl": "https://www.td.com/us",
+      "websiteUrl": "https://www.td.com/us/en/personal-banking",
+      "active": true
+    },
+    {
+      "id": "issuer_us_truist",
+      "countryCode": "US",
+      "slug": "truist",
+      "displayName": "Truist",
+      "websiteUrl": "https://www.truist.com/",
       "active": true
     },
     {
@@ -98,6 +162,14 @@
       "slug": "us-bank",
       "displayName": "U.S. Bank",
       "websiteUrl": "https://www.usbank.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_usaa",
+      "countryCode": "US",
+      "slug": "usaa",
+      "displayName": "USAA",
+      "websiteUrl": "https://www.usaa.com/",
       "active": true
     },
     {
