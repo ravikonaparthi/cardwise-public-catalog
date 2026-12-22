@@ -1,1 +1,0 @@
-# cardwise-public-catalog

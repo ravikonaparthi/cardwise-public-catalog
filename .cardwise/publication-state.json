@@ -1,0 +1,13 @@
+{
+  "schemaVersion": "1.0.0",
+  "repository": {
+    "owner": "ravikonaparthi",
+    "name": "cardwise-public-catalog",
+    "branch": "main"
+  },
+  "publishedAt": "2026-12-22T02:41:16.745Z",
+  "rootManifestSha256": "f528ebff467f4eac79d0a0bd25847497fb105da4471ba44af35f6b27575a92fd",
+  "countryCatalogSha256": {
+    "US": "a9dcc169909da858d10c8347268852003792b90bfdd7efb61ac75d70b2cb7a1c"
+  }
+}

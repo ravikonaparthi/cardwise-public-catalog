@@ -1,0 +1,424 @@
+{
+  "schemaVersion": "2.0.0",
+  "countryCode": "US",
+  "catalogVersion": "1.0.0",
+  "generatedAt": "2026-12-22T02:41:16.095Z",
+  "issuers": [
+    {
+      "id": "issuer_us_amex",
+      "countryCode": "US",
+      "slug": "amex",
+      "displayName": "American Express",
+      "websiteUrl": "https://www.americanexpress.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_bank_of_america",
+      "countryCode": "US",
+      "slug": "bank-of-america",
+      "displayName": "Bank of America",
+      "websiteUrl": "https://www.bankofamerica.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_barclays",
+      "countryCode": "US",
+      "slug": "barclays",
+      "displayName": "Barclays",
+      "websiteUrl": "https://www.barclaysus.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_capital_one",
+      "countryCode": "US",
+      "slug": "capital-one",
+      "displayName": "Capital One",
+      "websiteUrl": "https://www.capitalone.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_chase",
+      "countryCode": "US",
+      "slug": "chase",
+      "displayName": "Chase",
+      "websiteUrl": "https://www.chase.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_citi",
+      "countryCode": "US",
+      "slug": "citi",
+      "displayName": "Citi",
+      "websiteUrl": "https://www.citi.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_discover",
+      "countryCode": "US",
+      "slug": "discover",
+      "displayName": "Discover",
+      "websiteUrl": "https://www.discover.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_navy_federal",
+      "countryCode": "US",
+      "slug": "navy-federal",
+      "displayName": "Navy Federal Credit Union",
+      "websiteUrl": "https://www.navyfederal.org/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_pnc",
+      "countryCode": "US",
+      "slug": "pnc",
+      "displayName": "PNC",
+      "websiteUrl": "https://www.pnc.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_synchrony",
+      "countryCode": "US",
+      "slug": "synchrony",
+      "displayName": "Synchrony",
+      "websiteUrl": "https://www.synchrony.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_td_bank_us",
+      "countryCode": "US",
+      "slug": "td-bank-us",
+      "displayName": "TD Bank US",
+      "websiteUrl": "https://www.td.com/us",
+      "active": true
+    },
+    {
+      "id": "issuer_us_us_bank",
+      "countryCode": "US",
+      "slug": "us-bank",
+      "displayName": "U.S. Bank",
+      "websiteUrl": "https://www.usbank.com/",
+      "active": true
+    },
+    {
+      "id": "issuer_us_wells_fargo",
+      "countryCode": "US",
+      "slug": "wells-fargo",
+      "displayName": "Wells Fargo",
+      "websiteUrl": "https://www.wellsfargo.com/",
+      "active": true
+    }
+  ],
+  "cards": [
+    {
+      "id": "us-amex-gold-card",
+      "issuerId": "issuer_us_amex",
+      "issuerSlug": "amex",
+      "displayName": "American Express® Gold Card",
+      "countryCode": "US",
+      "currencyCode": "USD",
+      "network": "AMEX",
+      "cardType": "PERSONAL",
+      "productUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "termsUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "pricingUrl": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+      "rewards": [
+        {
+          "kind": "base",
+          "unit": "points_per_dollar",
+          "rate": 1,
+          "capPeriod": "none",
+          "requiresActivation": false,
+          "sortOrder": 0,
+          "notes": "Numeric benefits not populated in fixture; verify against official source before production use."
+        }
+      ],
+      "fees": [
+        {
+          "feeType": "annual",
+          "currencyCode": "USD",
+          "description": "Refer to official pricing page; amount not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "foreign_transaction",
+          "description": "Refer to official terms; percentage not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "balance_transfer",
+          "description": "Refer to official terms; fee not verified in fixture.",
+          "waivedFirstYear": false
+        }
+      ],
+      "apr": [
+        {
+          "aprType": "purchase",
+          "variable": true,
+          "description": "Variable APR per issuer terms; verify on official pricing page."
+        }
+      ],
+      "eligibility": [],
+      "welcomeBonuses": [],
+      "promotions": [],
+      "effectiveFrom": "2025-01-01",
+      "discontinued": false,
+      "verificationStatus": "unverified",
+      "sourceReferences": [
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+          "title": "Amex Gold Card product page"
+        }
+      ],
+      "catalogVersion": "2.0.0"
+    },
+    {
+      "id": "us-capital-one-venture",
+      "issuerId": "issuer_us_capital_one",
+      "issuerSlug": "capital-one",
+      "displayName": "Capital One Venture Rewards Credit Card",
+      "countryCode": "US",
+      "currencyCode": "USD",
+      "network": "VISA",
+      "cardType": "PERSONAL",
+      "productUrl": "https://www.capitalone.com/credit-cards/venture/",
+      "termsUrl": "https://www.capitalone.com/credit-cards/venture/",
+      "pricingUrl": "https://www.capitalone.com/credit-cards/venture/",
+      "rewards": [
+        {
+          "kind": "base",
+          "unit": "points_per_dollar",
+          "rate": 1,
+          "capPeriod": "none",
+          "requiresActivation": false,
+          "sortOrder": 0,
+          "notes": "Numeric benefits not populated in fixture; verify against official source before production use."
+        }
+      ],
+      "fees": [
+        {
+          "feeType": "annual",
+          "currencyCode": "USD",
+          "description": "Refer to official pricing page; amount not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "foreign_transaction",
+          "description": "Refer to official terms; percentage not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "balance_transfer",
+          "description": "Refer to official terms; fee not verified in fixture.",
+          "waivedFirstYear": false
+        }
+      ],
+      "apr": [
+        {
+          "aprType": "purchase",
+          "variable": true,
+          "description": "Variable APR per issuer terms; verify on official pricing page."
+        }
+      ],
+      "eligibility": [],
+      "welcomeBonuses": [],
+      "promotions": [],
+      "effectiveFrom": "2025-01-01",
+      "discontinued": false,
+      "verificationStatus": "unverified",
+      "sourceReferences": [
+        {
+          "url": "https://www.capitalone.com/credit-cards/venture/",
+          "title": "Capital One Venture product page"
+        }
+      ],
+      "catalogVersion": "2.0.0"
+    },
+    {
+      "id": "us-chase-sapphire-preferred",
+      "issuerId": "issuer_us_chase",
+      "issuerSlug": "chase",
+      "displayName": "Chase Sapphire Preferred® Card",
+      "countryCode": "US",
+      "currencyCode": "USD",
+      "network": "VISA",
+      "cardType": "PERSONAL",
+      "productUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "termsUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "pricingUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "rewards": [
+        {
+          "kind": "base",
+          "unit": "points_per_dollar",
+          "rate": 1,
+          "capPeriod": "none",
+          "requiresActivation": false,
+          "sortOrder": 0,
+          "notes": "Numeric benefits not populated in fixture; verify against official source before production use."
+        }
+      ],
+      "fees": [
+        {
+          "feeType": "annual",
+          "currencyCode": "USD",
+          "description": "Refer to official pricing page; amount not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "foreign_transaction",
+          "description": "Refer to official terms; percentage not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "balance_transfer",
+          "description": "Refer to official terms; fee not verified in fixture.",
+          "waivedFirstYear": false
+        }
+      ],
+      "apr": [
+        {
+          "aprType": "purchase",
+          "variable": true,
+          "description": "Variable APR per issuer terms; verify on official pricing page."
+        }
+      ],
+      "eligibility": [],
+      "welcomeBonuses": [],
+      "promotions": [],
+      "effectiveFrom": "2025-01-01",
+      "discontinued": false,
+      "verificationStatus": "unverified",
+      "sourceReferences": [
+        {
+          "url": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+          "title": "Chase Sapphire Preferred product page"
+        }
+      ],
+      "catalogVersion": "2.0.0"
+    },
+    {
+      "id": "us-citi-double-cash",
+      "issuerId": "issuer_us_citi",
+      "issuerSlug": "citi",
+      "displayName": "Citi Double Cash® Card",
+      "countryCode": "US",
+      "currencyCode": "USD",
+      "network": "MASTERCARD",
+      "cardType": "PERSONAL",
+      "productUrl": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "termsUrl": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "pricingUrl": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+      "rewards": [
+        {
+          "kind": "base",
+          "unit": "points_per_dollar",
+          "rate": 1,
+          "capPeriod": "none",
+          "requiresActivation": false,
+          "sortOrder": 0,
+          "notes": "Numeric benefits not populated in fixture; verify against official source before production use."
+        }
+      ],
+      "fees": [
+        {
+          "feeType": "annual",
+          "currencyCode": "USD",
+          "description": "Refer to official pricing page; amount not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "foreign_transaction",
+          "description": "Refer to official terms; percentage not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "balance_transfer",
+          "description": "Refer to official terms; fee not verified in fixture.",
+          "waivedFirstYear": false
+        }
+      ],
+      "apr": [
+        {
+          "aprType": "purchase",
+          "variable": true,
+          "description": "Variable APR per issuer terms; verify on official pricing page."
+        }
+      ],
+      "eligibility": [],
+      "welcomeBonuses": [],
+      "promotions": [],
+      "effectiveFrom": "2025-01-01",
+      "discontinued": false,
+      "verificationStatus": "unverified",
+      "sourceReferences": [
+        {
+          "url": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+          "title": "Citi Double Cash product page"
+        }
+      ],
+      "catalogVersion": "2.0.0"
+    },
+    {
+      "id": "us-discover-it-cash-back",
+      "issuerId": "issuer_us_discover",
+      "issuerSlug": "discover",
+      "displayName": "Discover it® Cash Back",
+      "countryCode": "US",
+      "currencyCode": "USD",
+      "network": "DISCOVER",
+      "cardType": "PERSONAL",
+      "productUrl": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "termsUrl": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "pricingUrl": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+      "rewards": [
+        {
+          "kind": "base",
+          "unit": "points_per_dollar",
+          "rate": 1,
+          "capPeriod": "none",
+          "requiresActivation": false,
+          "sortOrder": 0,
+          "notes": "Numeric benefits not populated in fixture; verify against official source before production use."
+        }
+      ],
+      "fees": [
+        {
+          "feeType": "annual",
+          "currencyCode": "USD",
+          "description": "Refer to official pricing page; amount not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "foreign_transaction",
+          "description": "Refer to official terms; percentage not verified in fixture.",
+          "waivedFirstYear": false
+        },
+        {
+          "feeType": "balance_transfer",
+          "description": "Refer to official terms; fee not verified in fixture.",
+          "waivedFirstYear": false
+        }
+      ],
+      "apr": [
+        {
+          "aprType": "purchase",
+          "variable": true,
+          "description": "Variable APR per issuer terms; verify on official pricing page."
+        }
+      ],
+      "eligibility": [],
+      "welcomeBonuses": [],
+      "promotions": [],
+      "effectiveFrom": "2025-01-01",
+      "discontinued": false,
+      "verificationStatus": "unverified",
+      "sourceReferences": [
+        {
+          "url": "https://www.discover.com/credit-cards/cash-back/it-card.html",
+          "title": "Discover it Cash Back product page"
+        }
+      ],
+      "catalogVersion": "2.0.0"
+    }
+  ]
+}
