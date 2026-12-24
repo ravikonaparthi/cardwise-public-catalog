@@ -3,12 +3,12 @@
   "countryCode": "US",
   "currency": "USD",
   "schemaVersion": "2.0.0",
-  "lastUpdatedAt": "2026-12-23T19:46:39.600Z",
+  "lastUpdatedAt": "2026-12-24T19:46:13.300Z",
   "activeCardCount": 5,
   "discontinuedCardCount": 0,
   "catalogUrl": "https://ravikonaparthi.github.io/cardwise-public-catalog/catalog/us/cards.json",
   "imageManifestUrl": "https://ravikonaparthi.github.io/cardwise-public-catalog/images/us/manifest.json",
-  "sha256": "4cd90cfe961faf6fddbc1885dbfb4b5a055d5fd59b9542f068624c5179011375",
+  "sha256": "f705a3d260d0c6ec21fe1918691b43548d9d062286c9a75005c656994061291b",
   "imageCatalogVersion": "1.0.0",
   "imageCatalogSchemaVersion": "1.0.0"
 }
