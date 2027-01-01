@@ -5,10 +5,10 @@
     "name": "cardwise-public-catalog",
     "branch": "main"
   },
-  "publishedAt": "2026-12-31T20:47:07.770Z",
-  "previousValidCommitSha": "35cf14eb6ff102e4c8c609ab740b349d9b3c8b0e",
-  "rootManifestSha256": "decd4147f5c6791a31a5d281601178b21ba6925254ffde74b5cd01461585f929",
+  "publishedAt": "2027-01-01T21:09:12.147Z",
+  "previousValidCommitSha": "8e5daa89aacda0b1621ea03f235c561b0004cddd",
+  "rootManifestSha256": "60c96545c31d552182fe184647f63926b031375fedd52486d7ed5ce8b52a319d",
   "countryCatalogSha256": {
-    "US": "0423b40f21d9aad4ed47bfc40e4b437bb87ba87b35d901f92d5b8ab3db02076a"
+    "US": "ab05623705b85a0ab02edcaf902273f0392e6418dfb7bfee9048de36b1b66291"
   }
 }
